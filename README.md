@@ -1,4 +1,4 @@
-# kicad-bom-tool
+# kicad-bom
 
 Populate KiCad schematic BOM fields (MPN, Manufacturer) from distributor catalogs via [PCBParts](https://pcbparts.dev/).
 
