@@ -6,7 +6,7 @@ Reads `.kicad_sch` files (including hierarchical sub-sheets), looks up parts, an
 
 ## Install
 
-Requires [kiutils-rs](https://github.com/kiforge/kiutils-rs) as a sibling directory.
+Requires [kiutils-rs](https://github.com/Milind220/kiutils-rs) as a sibling directory.
 
 ```bash
 cargo install --path .
